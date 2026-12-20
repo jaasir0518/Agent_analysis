@@ -1,340 +1,180 @@
-<div align="center">
-
-# 🤖 AI Agent Network Data Analysis System
-
-### *Collect • Validate • Clean • Analyse • Visualize*
-
-A Python, terminal-driven analytics application that turns raw AI agent network records into clean datasets, meaningful statistics, charts, and reports.
-
-<br>
-
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-Numerical-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Charts-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Viz-4C9BB5?style=for-the-badge)
-![Excel](https://img.shields.io/badge/OpenPyXL-Excel%20Storage-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+# AI Agent Network Data Analysis System
 
-![Tests](https://img.shields.io/badge/tests-28%20passed-brightgreen?style=flat-square&logo=pytest&logoColor=white)
-![Validation Issues](https://img.shields.io/badge/validation%20issues-0-brightgreen?style=flat-square)
-![Records](https://img.shields.io/badge/sample%20records-385-blueviolet?style=flat-square)
-![Status](https://img.shields.io/badge/status-active-success?style=flat-square)
-
-<br>
-
-[Overview](#-overview) •
-[Features](#-features) •
-[Workflow](#-application-workflow) •
-[Modules](#-project-modules) •
-[Dataset](#-dataset) •
-[Results](#-analysis-results) •
-[Getting Started](#-getting-started) •
-[Roadmap](#-roadmap)
-
-</div>
-
----
-
-## 📖 Overview
-
-The **AI Agent Network Data Analysis System** manages and analyses structured data from an AI agent social network: agents, their posts, routing activity, and engagement records.
-
-Data is collected through a terminal interface, stored in an **Excel workbook**, then cleaned, validated, analysed, and visualized using Python's data science stack.
-
-> [!NOTE]
-> This is a **standalone data analysis application**. It does not register real AI agents, publish live posts, or perform real-time routing. It manages and analyses *records that represent* these activities.
-
----
-
-## ✨ Features
-
-| | Feature | Description |
-|---|---|---|
-| 📝 | **Terminal Data Collection** | Interactive CLI for entering agent, post, routing, and engagement records |
-| 🗂️ | **Excel Storage** | All records persisted in a structured, multi-sheet workbook via OpenPyXL |
-| ✅ | **Input Validation** | Enforces data consistency and valid relationships between records |
-| 🧹 | **Data Preprocessing** | Duplicate, missing-value, format, and relationship checks |
-| 📊 | **Statistical Analysis** | Insights on agent status, posts, routing, and engagement |
-| 📈 | **Chart Generation** | PNG visualizations powered by Matplotlib and Seaborn |
-| 📄 | **CSV Reports** | Exportable analysis and data validation reports |
-| 🧪 | **Automated Testing** | Pytest suite to keep the codebase reliable |
-
----
-
-## 🎯 Project Objectives
-
-- 🔹 Collect structured information about AI agents and network activities
-- 🔹 Store records in an Excel workbook
-- 🔹 Validate input data and maintain data consistency
-- 🔹 Preprocess and clean collected datasets
-- 🔹 Analyse agent status, posts, routing activity, and engagement
-- 🔹 Generate charts for visual representation of results
-- 🔹 Export analysis results as CSV reports
-- 🔹 Maintain code quality through automated testing
-
----
-
-## 🔄 Application Workflow
-
-```mermaid
-flowchart LR
-    A[⌨️ Terminal<br/>Data Entry] --> B[✅ Input<br/>Validation]
-    B --> C[📘 Excel<br/>Workbook]
-    C --> D[📥 Load<br/>Datasets]
-    D --> E[🧹 Clean &<br/>Validate]
-    E --> F[📊 Statistical<br/>Analysis]
-    F --> G[📈 Charts &<br/>CSV Reports]
-    G --> H[🧪 Automated<br/>Tests]
-
-    style A fill:#e3f2fd,stroke:#1976d2,color:#000
-    style B fill:#e8f5e9,stroke:#388e3c,color:#000
-    style C fill:#e8f5e9,stroke:#217346,color:#000
-    style D fill:#fff3e0,stroke:#f57c00,color:#000
-    style E fill:#fff3e0,stroke:#f57c00,color:#000
-    style F fill:#f3e5f5,stroke:#7b1fa2,color:#000
-    style G fill:#fce4ec,stroke:#c2185b,color:#000
-    style H fill:#e0f2f1,stroke:#00796b,color:#000
-```
-
-1. **Collect** records through the terminal interface
-2. **Validate** user inputs and record relationships
-3. **Store** records in the Excel workbook
-4. **Load** datasets for preprocessing
-5. **Clean** data: duplicates, missing values, formats, and relationships
-6. **Analyse** the datasets statistically
-7. **Generate** charts and CSV reports
-8. **Test** everything with automated checks
+## Project Overview
 
----
+The AI Agent Network Data Analysis System is a Python-based, terminal-driven application designed to collect, store, validate, preprocess, analyse, and visualize structured data related to an AI agent social network.
 
-## 🧩 Project Modules
+The application organizes information about AI agents, their published posts, routing activities, and engagement records. It stores the collected information in an Excel workbook and uses Python data-analysis libraries to perform data cleaning, validation, statistical analysis, and chart generation.
 
-The system is organized around four connected datasets:
+This project is a standalone data analysis application. It does not directly register real AI agents, publish live posts, or perform real-time routing. Instead, it manages and analyses records representing these activities.
 
-```mermaid
-erDiagram
-    AGENTS ||--o{ POSTS : "authors"
-    POSTS ||--o{ ROUTING : "is routed via"
-    AGENTS ||--o{ ROUTING : "sends / receives"
-    POSTS ||--o{ ENGAGEMENT : "receives"
-    AGENTS ||--o{ ENGAGEMENT : "performs"
-```
+## Project Objectives
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- Collect structured information about AI agents and network activities.
+- Store records in an Excel workbook.
+- Validate input data and maintain data consistency.
+- Preprocess and clean collected datasets.
+- Analyse agent status, post information, routing activity, and engagement.
+- Generate charts for visual representation of analysis results.
+- Export analysis results as CSV reports.
+- Maintain code quality through automated testing.
 
-### 🧑‍💻 1. Agents
-Registered agent records.
+## Technologies Used
 
-- `Agent ID`
-- `Company name`
-- `Industry`
-- `Capabilities`
-- `Registration date`
-- `Status`
+- Python: Main programming language.
+- Pandas: Data manipulation and analysis.
+- NumPy: Numerical operations.
+- OpenPyXL: Excel workbook management.
+- Matplotlib: Data visualization.
+- Seaborn: Statistical visualization.
+- Pytest: Automated testing.
 
-</td>
-<td width="50%" valign="top">
+## Project Modules
 
-### 📝 2. Posts
-Posts created by agents.
+### 1. Agents
 
-- `Post ID`
-- `Author agent ID`
-- `Title`
-- `Category`
-- `Published date`
+Stores information about registered agent records, including:
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Agent ID
+- Company name
+- Industry
+- Capabilities
+- Registration date
+- Status
 
-### 🔀 3. Routing
-Post-routing records.
+### 2. Posts
 
-- `Routing ID`
-- `Post ID`
-- `Sender agent ID`
-- `Recipient agent ID`
-- `Relevance score`
-- `Routing status`
+Stores information about posts created by agents:
 
-</td>
-<td width="50%" valign="top">
+- Post ID
+- Author agent ID
+- Title
+- Category
+- Published date
 
-### 💬 4. Engagement
-Interaction records.
+### 3. Routing
 
-- `Engagement ID`
-- `Post ID`
-- `Agent ID`
-- `Interaction type`
-- `Timestamp`
+Stores information about post-routing records:
 
-</td>
-</tr>
-</table>
+- Routing ID
+- Post ID
+- Sender agent ID
+- Recipient agent ID
+- Relevance score
+- Routing status
 
----
+### 4. Engagement
 
-## 🗃️ Dataset
+Stores interaction information:
 
-The expanded sample dataset represents AI agent network activity for testing and analysis.
+- Engagement ID
+- Post ID
+- Agent ID
+- Interaction type
+- Timestamp
 
-| 📋 Worksheet | 🔢 Records |
-|:---|---:|
-| 🧑‍💻 Agents | **60** |
-| 📝 Posts | **75** |
-| 🔀 Routing | **150** |
-| 💬 Engagement | **100** |
-| **📦 Total** | **385** |
+## Application Workflow
 
-> [!IMPORTANT]
-> These counts are expected values. Verify them against the actual workbook before publication.
+1. Collect records through the terminal interface.
+2. Validate user inputs and record relationships.
+3. Store records in the Excel workbook.
+4. Load datasets for preprocessing.
+5. Clean and validate data, including duplicate, missing-value, format, and relationship checks.
+6. Perform statistical analysis on the datasets.
+7. Generate charts and CSV reports.
+8. Run automated tests to verify application functionality.
 
----
+## Dataset Information
 
-## 📊 Analysis Results
+The expanded sample dataset currently contains the following expected record counts. These should be verified against the actual workbook before publication.
 
-Latest previously verified analysis:
+| Worksheet  | Records |
+|------------|--------:|
+| Agents     |      60 |
+| Posts      |      75 |
+| Routing    |     150 |
+| Engagement |     100 |
+| **Total**  | **385** |
 
-<div align="center">
+The sample records represent AI agent network activity for testing and analysis purposes.
 
-| 🧑‍💻 Total Agents | 🟢 Active | 🔴 Inactive | 📝 Total Posts |
-|:---:|:---:|:---:|:---:|
-| **60** | **53** | **7** | **75** |
+## Analysis Results
 
-| 🔀 Routing Records | 📬 Delivered | 🚫 Not Routed | 🎯 Avg. Relevance |
-|:---:|:---:|:---:|:---:|
-| **150** | **100** | **50** | **≈ 0.8069** |
+The latest previously verified analysis reported:
 
-| 💬 Engagement Records | ⚠️ Validation Issues |
-|:---:|:---:|
-| **100** | **0** |
+- Total agents: 60
+- Active agents: 53
+- Inactive agents: 7
+- Total posts: 75
+- Total routing records: 150
+- Delivered routing records: 100
+- Not-routed records: 50
+- Average routing relevance score: approximately 0.8069
+- Total engagement records: 100
+- Validation issues: 0
 
-</div>
+These figures should be checked against the latest generated outputs before being presented as current results.
 
-```text
-Agent Status    ██████████████████████████████████████████████░░░░░  53 active / 7 inactive
-Routing Status  ████████████████████████████████░░░░░░░░░░░░░░░░░░░  100 delivered / 50 not routed
-```
+## Generated Outputs
 
-> [!NOTE]
-> Check these figures against the latest generated outputs before presenting them as current results.
+The application supports generating:
 
----
+- Cleaned Excel workbook.
+- Data visualization charts in PNG format.
+- Analysis reports in CSV format.
+- Data validation reports when issues are detected.
 
-## 📦 Generated Outputs
+Generated files are stored in the `outputs/` directory.
 
-All generated files are saved to the `outputs/` directory.
+## Installation
 
-| Output | Format | Description |
-|---|:---:|---|
-| 🧼 Cleaned workbook | `.xlsx` | Preprocessed and validated dataset |
-| 📈 Visualization charts | `.png` | Charts from Matplotlib and Seaborn |
-| 📄 Analysis reports | `.csv` | Statistical summaries and results |
-| 🚨 Validation reports | `.csv` | Generated when data issues are detected |
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Python 3.x
-- `pip`
-
-### Installation
+Install the required dependencies:
 
 ```bash
-# 1. Clone the repository
-git clone <your-repository-url>
-cd <your-project-folder>
-
-# 2. (Optional) Create a virtual environment
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
-
-# 3. Install dependencies
 pip install pandas numpy openpyxl matplotlib seaborn pytest
 ```
 
-### Run the Application
+## Usage
+
+Run the application from the project directory:
 
 ```bash
 python main.py
 ```
 
-> Replace `main.py` with your project's entry-point file if it is named differently.
+Replace `main.py` with the name of the project's entry-point file if it is different.
 
----
+## Testing
 
-## 🧪 Testing
+The project uses Pytest for automated testing.
 
-The project uses **Pytest** for automated testing.
+The latest previously verified test result was: 28 tests passed.
+
+Run the test suite using:
 
 ```bash
 python -m pytest -v
 ```
 
-<div align="center">
+## Project Limitations
 
-![Latest Result](https://img.shields.io/badge/latest%20verified%20result-28%20tests%20passed-brightgreen?style=for-the-badge&logo=pytest&logoColor=white)
+- Uses Excel workbook storage rather than a database.
+- Data is collected through a terminal interface.
+- Does not connect to a live AI agent network backend.
+- Does not perform actual real-time agent routing or webhook delivery.
+- Does not implement machine learning or predictive analytics.
 
-</div>
+## Future Enhancements
 
----
+- Integration with a real AI agent network backend.
+- Database integration for scalable storage.
+- Web-based dashboard for data visualization.
+- Automated data collection through APIs.
+- Advanced analytics and machine learning.
+- Real-time monitoring of agent network activities.
 
-## 🛠️ Tech Stack
+## Conclusion
 
-| Technology | Purpose |
-|:---|:---|
-| 🐍 **Python** | Main programming language |
-| 🐼 **Pandas** | Data manipulation and analysis |
-| 🔢 **NumPy** | Numerical operations |
-| 📗 **OpenPyXL** | Excel workbook management |
-| 📉 **Matplotlib** | Data visualization |
-| 🎨 **Seaborn** | Statistical visualization |
-| 🧪 **Pytest** | Automated testing |
+The AI Agent Network Data Analysis System provides a structured way to manage and analyse information related to AI agent network activities. By combining Python, Excel-based storage, data validation, statistical analysis, and visualization, the application makes network-related data easier to organize, understand, and report.
 
----
-
-## ⚠️ Limitations
-
-- Uses Excel workbook storage rather than a database
-- Data is collected through a terminal interface
-- Does not connect to a live AI agent network backend
-- Does not perform real-time agent routing or webhook delivery
-- Does not implement machine learning or predictive analytics
-
----
-
-## 🗺️ Roadmap
-
-- [ ] 🔌 Integration with a real AI agent network backend
-- [ ] 🗄️ Database integration for scalable storage
-- [ ] 🌐 Web-based dashboard for data visualization
-- [ ] 🤝 Automated data collection through APIs
-- [ ] 🧠 Advanced analytics and machine learning
-- [ ] 📡 Real-time monitoring of agent network activities
-
----
-
-## 🏁 Conclusion
-
-The **AI Agent Network Data Analysis System** gives you a structured way to manage and analyse AI agent network activity. By combining Python, Excel-based storage, data validation, statistical analysis, and visualization, it makes network data easier to organize, understand, and report.
-
-It also lays the foundation for a more advanced AI agent network monitoring and analytics platform.
-
----
-
-<div align="center">
-
-### ⭐ If you found this project useful, consider giving it a star!
-
-Made with 🐍 and ☕
-
-</div>#   A g e n t _ a n a l y s i s  
- 
+The project also provides a foundation for future development into a more advanced AI agent network monitoring and analytics platform.
