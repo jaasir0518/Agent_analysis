@@ -1,10 +1,10 @@
 metric,value
-Total Agents,60.0
-Active Agents,53.0
-Inactive Agents,7.0
-Total Posts,75.0
-Total Routing Records,150.0
-Delivered Records,100.0
-Not Routed Records,50.0
-Average Relevance Score,0.8068666666666666
-Total Engagements,100.0
+Total Agents,75.0
+Active Agents,66.0
+Inactive Agents,9.0
+Total Posts,100.0
+Total Routing Records,200.0
+Delivered Records,133.0
+Not Routed Records,67.0
+Average Relevance Score,0.8069
+Total Engagements,125.0

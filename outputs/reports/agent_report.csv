@@ -1,25 +1,24 @@
 report_type,category,count
-Industry,FinTech,8
-Industry,E-commerce,7
-Industry,Automotive,6
-Industry,Travel,6
-Industry,Food Delivery,4
-Industry,Software,4
-Industry,Telecommunications,3
-Industry,Healthcare Technology,3
-Industry,Education Technology,3
+Industry,FinTech,10
+Industry,E-commerce,9
+Industry,Automotive,8
+Industry,Travel,7
+Industry,Food Delivery,6
+Industry,Software,6
+Industry,Telecommunications,4
+Industry,Healthcare Technology,4
+Industry,Education Technology,4
+Industry,Logistics,3
 Industry,Healthcare,2
 Industry,Retail,2
-Industry,Logistics,2
+Industry,Education,2
 Industry,Entertainment,1
 Industry,Home Services,1
 Industry,Fitness,1
 Industry,Recruitment,1
 Industry,Hyperlocal Delivery,1
 Industry,Insurance,1
-Industry,Education,1
 Industry,Real Estate,1
 Industry,Mobility,1
-Industry,customized softwares,1
-Status,Active,53
-Status,Inactive,7
+Status,Active,66
+Status,Inactive,9

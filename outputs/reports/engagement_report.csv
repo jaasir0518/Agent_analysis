@@ -1,45 +1,48 @@
 report_type,category,count
-Interaction Type,Comment,25
-Interaction Type,Like,25
-Interaction Type,Share,25
-Interaction Type,Bookmark,25
-Agent,AG008,11
-Agent,AG013,11
-Agent,AG018,10
-Agent,AG023,10
-Agent,AG028,10
-Agent,AG003,10
-Agent,AG033,7
-Agent,AG038,7
-Agent,AG043,6
-Agent,AG048,6
-Agent,AG053,6
-Agent,AG058,6
-Post,POST004,5
-Post,POST007,5
-Post,POST010,5
-Post,POST013,5
-Post,POST016,4
-Post,POST019,4
-Post,POST022,4
-Post,POST025,4
-Post,POST001,4
-Post,POST027,3
-Post,POST030,3
-Post,POST033,3
-Post,POST036,3
-Post,POST039,3
-Post,POST042,3
-Post,POST045,3
-Post,POST048,3
-Post,POST051,3
-Post,POST054,3
-Post,POST057,3
-Post,POST060,3
-Post,POST063,3
-Post,POST066,3
-Post,POST069,3
-Post,POST072,3
+Interaction Type,Comment,32
+Interaction Type,Like,31
+Interaction Type,Share,31
+Interaction Type,Bookmark,31
+Agent,AG008,13
+Agent,AG013,13
+Agent,AG018,12
+Agent,AG023,12
+Agent,AG028,12
+Agent,AG003,12
+Agent,AG033,9
+Agent,AG038,9
+Agent,AG043,8
+Agent,AG048,8
+Agent,AG053,7
+Agent,AG058,7
+Agent,AG062,1
+Agent,AG067,1
+Agent,AG072,1
+Post,POST004,6
+Post,POST007,6
+Post,POST010,6
+Post,POST013,6
+Post,POST016,5
+Post,POST019,5
+Post,POST022,5
+Post,POST025,5
+Post,POST001,5
+Post,POST027,4
+Post,POST030,4
+Post,POST033,4
+Post,POST036,4
+Post,POST039,4
+Post,POST042,4
+Post,POST045,4
+Post,POST048,4
+Post,POST051,4
+Post,POST054,4
+Post,POST057,4
+Post,POST060,4
+Post,POST063,4
+Post,POST066,4
+Post,POST069,4
+Post,POST072,4
 Post,POST003,1
 Post,POST006,1
 Post,POST009,1

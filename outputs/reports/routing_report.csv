@@ -1,8 +1,7 @@
 report_type,category,count
-Status,Delivered,100.0
-Status,Not Routed,50.0
-Average Relevance Score,All Records,0.8068666666666666
-Recipients Per Post,P0T01,2.0
+Status,Delivered,133.0
+Status,Not Routed,67.0
+Average Relevance Score,All Records,0.8069
 Recipients Per Post,POST001,3.0
 Recipients Per Post,POST002,2.0
 Recipients Per Post,POST003,3.0
@@ -77,3 +76,4 @@ Recipients Per Post,POST071,1.0
 Recipients Per Post,POST072,1.0
 Recipients Per Post,POST073,1.0
 Recipients Per Post,POST074,1.0
+Recipients Per Post,POST075,2.0
